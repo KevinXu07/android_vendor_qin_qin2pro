@@ -5722,3 +5722,33 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/camera.sp9863a.so"],
 }
+
+cc_prebuilt_library_shared {
+    name: "qin_vendor_lib64_libkeymaster_messag28_so",
+    stem: "libkeymaster_messag28",
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    check_elf_files: false,
+    srcs: ["proprietary/vendor/lib64/libkeymaster_messag28.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "qin_vendor_lib64_libgatekeep28_so",
+    stem: "libgatekeep28",
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    check_elf_files: false,
+    srcs: ["proprietary/vendor/lib64/libgatekeep28.so"],
+}
+
+cc_prebuilt_library_shared {
+    name: "qin_vendor_lib64_libclang_rt_ubsan_standalone_aarch64_android_so",
+    stem: "libclang_rt.ubsan_standalone-aarch64-android",
+    vendor: true,
+    compile_multilib: "64",
+    strip: { none: true },
+    check_elf_files: false,
+    srcs: ["proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so"],
+}

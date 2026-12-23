@@ -1123,3 +1123,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_lib_camera_device_1_0_impl_so \
     qin_vendor_lib64_camera_device_3_4_external_impl_so \
     qin_vendor_lib_camera_device_3_4_external_impl_so
+
+# Android 9 message libraries for the stock Trusty keymaster/gatekeeper HALs
+PRODUCT_PACKAGES += qin_vendor_lib64_libkeymaster_messag28_so qin_vendor_lib64_libgatekeep28_so qin_vendor_lib64_libclang_rt_ubsan_standalone_aarch64_android_so
