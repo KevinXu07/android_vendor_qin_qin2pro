@@ -33,7 +33,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_bin_hw_android_hardware_drm_1_1_service_widevine \
     qin_vendor_bin_hw_android_hardware_usb_1_1_service \
     qin_vendor_bin_hw_sprdrild \
-    qin_vendor_bin_hw_vendor_sprd_hardware_aprd_1_0_service \
     qin_vendor_bin_hw_vendor_sprd_hardware_connmgr_1_0_service \
     qin_vendor_bin_hw_vendor_sprd_hardware_enhance_1_0_service \
     qin_vendor_bin_hw_vendor_sprd_hardware_face_1_0_service \
@@ -84,9 +83,7 @@ PRODUCT_PACKAGES += \
     qin_vendor_bin_systemDebuggerd \
     qin_vendor_bin_thermald \
     qin_vendor_bin_tsupplicant \
-    qin_vendor_bin_wifi_mac_gen \
-    qin_vendor_bin_ylog_lite \
-    qin_vendor_bin_ylog_lite_cli
+    qin_vendor_bin_wifi_mac_gen
 
 # 64-bit libraries
 PRODUCT_PACKAGES += \
@@ -109,7 +106,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_lib64_hw_keystore_sprdtrusty_so \
     qin_vendor_lib64_hw_memtrack_sp9863a_so \
     qin_vendor_lib64_hw_sensors_sp9863a_so \
-    qin_vendor_lib64_hw_vendor_sprd_hardware_aprd_1_0_impl_so \
     qin_vendor_lib64_hw_vendor_sprd_hardware_connmgr_1_0_impl_so \
     qin_vendor_lib64_hw_vendor_sprd_hardware_enhance_1_0_impl_so \
     qin_vendor_lib64_hw_vendor_sprd_hardware_gnss_2_0_impl_so \
@@ -240,7 +236,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_lib64_npidevice_libgetuid_so \
     qin_vendor_lib64_power_sprd_so \
     qin_vendor_lib64_production_libpubefuseapi_so \
-    qin_vendor_lib64_vendor_sprd_hardware_aprd_1_0_so \
     qin_vendor_lib64_vendor_sprd_hardware_connmgr_1_0_so \
     qin_vendor_lib64_vendor_sprd_hardware_enhance_1_0_so \
     qin_vendor_lib64_vendor_sprd_hardware_face_1_0_so \
@@ -275,7 +270,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_lib_hw_keystore_sprdtrusty_so \
     qin_vendor_lib_hw_memtrack_sp9863a_so \
     qin_vendor_lib_hw_sensors_sp9863a_so \
-    qin_vendor_lib_hw_vendor_sprd_hardware_aprd_1_0_impl_so \
     qin_vendor_lib_hw_vendor_sprd_hardware_connmgr_1_0_impl_so \
     qin_vendor_lib_hw_vendor_sprd_hardware_enhance_1_0_impl_so \
     qin_vendor_lib_hw_vendor_sprd_hardware_gnss_2_0_impl_so \
@@ -445,7 +439,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_lib_npidevice_nativemmifinger_so \
     qin_vendor_lib_power_sprd_so \
     qin_vendor_lib_production_libpubefuseapi_so \
-    qin_vendor_lib_vendor_sprd_hardware_aprd_1_0_so \
     qin_vendor_lib_vendor_sprd_hardware_connmgr_1_0_so \
     qin_vendor_lib_vendor_sprd_hardware_enhance_1_0_so \
     qin_vendor_lib_vendor_sprd_hardware_gnss_2_0_so \
@@ -539,7 +532,6 @@ PRODUCT_COPY_FILES += \
     $(QIN_BLOBS)/vendor/etc/init/srtd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/srtd.rc \
     $(QIN_BLOBS)/vendor/etc/init/thermald.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermald.rc \
     $(QIN_BLOBS)/vendor/etc/init/tsupplicant.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tsupplicant.rc \
-    $(QIN_BLOBS)/vendor/etc/init/vendor.sprd.hardware.aprd@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.aprd@1.0-service.rc \
     $(QIN_BLOBS)/vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc \
     $(QIN_BLOBS)/vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc \
     $(QIN_BLOBS)/vendor/etc/init/vendor.sprd.hardware.face@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.face@1.0-service.rc \
@@ -549,7 +541,6 @@ PRODUCT_COPY_FILES += \
     $(QIN_BLOBS)/vendor/etc/init/vendor.sprd.hardware.thermal@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.sprd.hardware.thermal@1.0-service.rc \
     $(QIN_BLOBS)/vendor/etc/init/wcn.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wcn.rc \
     $(QIN_BLOBS)/vendor/etc/init/wcnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/wcnd.rc \
-    $(QIN_BLOBS)/vendor/etc/init/ylog_lite.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ylog_lite.rc \
     $(QIN_BLOBS)/vendor/etc/media_codecs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs.xml \
     $(QIN_BLOBS)/vendor/etc/media_codecs_google_audio.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_audio.xml \
     $(QIN_BLOBS)/vendor/etc/media_codecs_google_telephony.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_codecs_google_telephony.xml \
