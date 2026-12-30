@@ -3882,26 +3882,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qin_vendor_bin_systemDebuggerd",
-    stem: "systemDebuggerd",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/bin/systemDebuggerd"],
-}
-
-cc_prebuilt_binary {
-    name: "qin_vendor_bin_factorytest",
-    stem: "factorytest",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/bin/factorytest"],
-}
-
-cc_prebuilt_binary {
     name: "qin_vendor_bin_cplogctl",
     stem: "cplogctl",
     vendor: true,

@@ -482,12 +482,6 @@ service iprenew_bt-pan /system/bin/dhcpcd -n
     oneshot
 
 
-service systemDebuggerd /vendor/bin/systemDebuggerd
-    # Don't start systemDebuggerd until after the real /data is mounted.
-    class late_start
-    user system
-    oneshot
-
 on property:vendor.debug.sysdump.enabled=true
     write /proc/sprd_sysdump "on"
     setprop persist.vendor.sysdump on

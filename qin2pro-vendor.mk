@@ -26,7 +26,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_bin_engpc \
     qin_vendor_bin_enhance_test \
     qin_vendor_bin_ext_data \
-    qin_vendor_bin_factorytest \
     qin_vendor_bin_flush_slog_modem \
     qin_vendor_bin_gpsd \
     qin_vendor_bin_hw_android_hardware_bluetooth_1_0_service_unisoc \
@@ -80,7 +79,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_bin_slogmodem \
     qin_vendor_bin_sprdstorageproxyd \
     qin_vendor_bin_srtd \
-    qin_vendor_bin_systemDebuggerd \
     qin_vendor_bin_thermald \
     qin_vendor_bin_tsupplicant \
     qin_vendor_bin_wifi_mac_gen
@@ -512,7 +510,6 @@ PRODUCT_COPY_FILES += \
     $(QIN_BLOBS)/vendor/etc/init/cp_diskserver.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cp_diskserver.rc \
     $(QIN_BLOBS)/vendor/etc/init/engpc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/engpc.rc \
     $(QIN_BLOBS)/vendor/etc/init/ext_data.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ext_data.rc \
-    $(QIN_BLOBS)/vendor/etc/init/factorytest.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/factorytest.rc \
     $(QIN_BLOBS)/vendor/etc/init/disable_fbcdc.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/disable_fbcdc.rc \
     $(QIN_BLOBS)/vendor/etc/init/hw/init.common.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.common.rc \
     $(QIN_BLOBS)/vendor/etc/init/hw/init.ram.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.ram.rc \
