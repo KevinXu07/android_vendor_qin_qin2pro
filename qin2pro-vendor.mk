@@ -85,14 +85,10 @@ PRODUCT_PACKAGES += \
 
 # 64-bit libraries
 PRODUCT_PACKAGES += \
-    qin_vendor_lib64_camera_device_3_2_impl_sprd_so \
-    qin_vendor_lib64_camera_device_3_3_impl_sprd_so \
-    qin_vendor_lib64_camera_device_3_4_impl_sprd_so \
     qin_vendor_lib64_egl_libEGL_POWERVR_ROGUE_so \
     qin_vendor_lib64_egl_libGLESv1_CM_POWERVR_ROGUE_so \
     qin_vendor_lib64_egl_libGLESv2_POWERVR_ROGUE_so \
     qin_vendor_lib64_hw_android_hardware_bluetooth_1_0_impl_unisoc_so \
-    qin_vendor_lib64_hw_android_hardware_camera_provider_2_4_impl_sprd_so \
     qin_vendor_lib64_hw_camera_sp9863a_so \
     qin_vendor_lib64_hw_dpu_sp9863a_so \
     qin_vendor_lib64_hw_enhance_sp9863a_so \
@@ -248,14 +244,10 @@ PRODUCT_PACKAGES += \
 
 # 32-bit libraries
 PRODUCT_PACKAGES += \
-    qin_vendor_lib_camera_device_3_2_impl_sprd_so \
-    qin_vendor_lib_camera_device_3_3_impl_sprd_so \
-    qin_vendor_lib_camera_device_3_4_impl_sprd_so \
     qin_vendor_lib_egl_libEGL_POWERVR_ROGUE_so \
     qin_vendor_lib_egl_libGLESv1_CM_POWERVR_ROGUE_so \
     qin_vendor_lib_egl_libGLESv2_POWERVR_ROGUE_so \
     qin_vendor_lib_hw_android_hardware_bluetooth_1_0_impl_unisoc_so \
-    qin_vendor_lib_hw_android_hardware_camera_provider_2_4_impl_sprd_so \
     qin_vendor_lib_hw_audio_primary_sp9863a_so \
     qin_vendor_lib_hw_dpu_sp9863a_so \
     qin_vendor_lib_hw_enhance_sp9863a_so \

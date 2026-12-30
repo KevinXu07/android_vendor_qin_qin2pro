@@ -59,16 +59,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_camera_device_3_4_impl_sprd_so",
-    stem: "camera.device@3.4-impl-sprd",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/camera.device@3.4-impl-sprd.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libvbeffect_so",
     stem: "libvbeffect",
     vendor: true,
@@ -739,16 +729,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_camera_device_3_3_impl_sprd_so",
-    stem: "camera.device@3.3-impl-sprd",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/camera.device@3.3-impl-sprd.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libDivRIL_so",
     stem: "libDivRIL",
     vendor: true,
@@ -816,16 +796,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/librilsprd-single.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_camera_device_3_2_impl_sprd_so",
-    stem: "camera.device@3.2-impl-sprd",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/camera.device@3.2-impl-sprd.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -1472,17 +1442,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_hw_android_hardware_camera_provider_2_4_impl_sprd_so",
-    stem: "android.hardware.camera.provider@2.4-impl-sprd",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-sprd.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_vendor_sprd_hardware_log_1_0_impl_so",
     stem: "vendor.sprd.hardware.log@1.0-impl",
     vendor: true,
@@ -1692,16 +1651,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/liblcswbxml2.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_camera_device_3_4_impl_sprd_so",
-    stem: "camera.device@3.4-impl-sprd",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/camera.device@3.4-impl-sprd.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -2475,16 +2424,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_camera_device_3_3_impl_sprd_so",
-    stem: "camera.device@3.3-impl-sprd",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/camera.device@3.3-impl-sprd.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libDivRIL_so",
     stem: "libDivRIL",
     vendor: true,
@@ -2552,16 +2491,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/librilsprd-single.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_camera_device_3_2_impl_sprd_so",
-    stem: "camera.device@3.2-impl-sprd",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/camera.device@3.2-impl-sprd.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -3235,17 +3164,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/enhance.sp9863a.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_hw_android_hardware_camera_provider_2_4_impl_sprd_so",
-    stem: "android.hardware.camera.provider@2.4-impl-sprd",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so"],
 }
 
 cc_prebuilt_library_shared {
