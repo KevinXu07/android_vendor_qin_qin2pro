@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: Apache-2.0
+// In the vendor tree because libdisplay_info is only visible to
+// drm_hwcomposer and to //vendor.
+cc_binary {
+    name: "android.hardware.composer.hwc3-service.qin",
+    defaults: ["android.hardware.composer.hwc3-service.drm.defaults"],
+    srcs: ["BufferInfoQin.cpp"],
+    compile_multilib: "64",
+    init_rc: ["hwc3-qin.rc"],
+    vintf_fragments: [":drm_hwcomposer_vintf_manifest"],
+}

@@ -28,7 +28,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libusc.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libawb1_so",
     stem: "libawb1",
@@ -38,7 +37,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libawb1.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_aprd_1_0_so",
@@ -58,16 +56,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libbt-vendor.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libaudionpi_so",
-    stem: "libaudionpi",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libaudionpi.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -171,17 +159,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libsprdaudiohal_so",
-    stem: "libsprdaudiohal",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libsprdaudiohal.so"],
-}
-
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libstagefright_sprd_mpeg4enc_so",
     stem: "libstagefright_sprd_mpeg4enc",
     vendor: true,
@@ -221,7 +198,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libsprdcnr.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libefuse_so",
     stem: "libefuse",
@@ -232,7 +208,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libefuse.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libcamfb_so",
     stem: "libcamfb",
@@ -242,7 +217,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libcamfb.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libpowerhal_cli_so",
@@ -293,7 +267,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libstagefright_sprd_mpeg4dec.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libSprdImageFilter_so",
@@ -365,7 +338,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libkernelbootcp.trusty.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libstagefright_sprd_h264enc_so",
     stem: "libstagefright_sprd_h264enc",
@@ -376,8 +348,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libstagefright_sprd_h264enc.so"],
 }
 
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libsprd_ril_so",
     stem: "libsprd-ril",
@@ -387,7 +357,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libsprd-ril.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libcamcommon_so",
@@ -419,7 +388,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libsprdfa.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libSprdPdAlgo_so",
     stem: "libSprdPdAlgo",
@@ -448,16 +416,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libcreatesurface.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libaudioparamteser_so",
-    stem: "libaudioparamteser",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libaudioparamteser.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -531,16 +489,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libsprdaudiohal_deathhandler_so",
-    stem: "libsprdaudiohal_deathhandler",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libsprdaudiohal_deathhandler.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libatci_so",
     stem: "libatci",
     vendor: true,
@@ -559,7 +507,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libstagefright_soft_imaadpcmdec.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libfacepose_so",
@@ -599,16 +546,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libpvrANDROID_WSEGL.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libsprdaudiohal_4_0_so",
-    stem: "libsprdaudiohal@4.0",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libsprdaudiohal@4.0.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -661,7 +598,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libsupl.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libomx_avcdec_hw_sprd_so",
     stem: "libomx_avcdec_hw_sprd",
@@ -691,7 +627,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libsprdhdr.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_face_1_0_so",
@@ -904,16 +839,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libwebrtc_audio_preprocessing_so",
-    stem: "libwebrtc_audio_preprocessing",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libwebrtc_audio_preprocessing.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libsprdlsc_so",
     stem: "libsprdlsc",
     vendor: true,
@@ -983,8 +908,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libeng_tok.so"],
 }
 
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libsprdscenedetect_so",
     stem: "libsprdscenedetect",
@@ -1024,7 +947,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/libomx_hevcenc_hw_sprd.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libstagefright_sprd_deintl_so",
@@ -1216,7 +1138,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/liblsc.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_libcamrt_so",
     stem: "libcamrt",
@@ -1237,7 +1158,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/librilsprd.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_radio_flavor_1_0_so",
     stem: "vendor.sprd.hardware.radio.flavor@1.0",
@@ -1247,7 +1167,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.radio.flavor@1.0.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_radio_1_0_so",
@@ -1369,7 +1288,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libsprdfacebeauty.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_connmgr_1_0_so",
     stem: "vendor.sprd.hardware.connmgr@1.0",
@@ -1400,7 +1318,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/vendor.sprd.hardware.wifi.hostapd@1.0.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_vendor_sprd_hardware_enhance_1_0_so",
     stem: "vendor.sprd.hardware.enhance@1.0",
@@ -1421,15 +1338,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/librpmbclient.so"],
 }
 
-
-
-
-
-
-
-
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_production_libpubefuseapi_so",
     stem: "libpubefuseapi",
@@ -1440,7 +1348,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/production/libpubefuseapi.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_vendor_sprd_hardware_aprd_1_0_impl_so",
@@ -1475,7 +1382,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/dpu.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_gralloc_sp9863a_so",
     stem: "gralloc.sp9863a",
@@ -1498,7 +1404,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/keystore.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_sensors_sp9863a_so",
     stem: "sensors.sp9863a",
@@ -1510,7 +1415,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/sensors.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_gatekeeper_default_so",
     stem: "gatekeeper.default",
@@ -1521,7 +1425,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/hw/gatekeeper.default.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_android_hardware_bluetooth_1_0_impl_unisoc_so",
@@ -1567,7 +1470,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/vendor.sprd.hardware.gnss@2.0-impl.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_gsp_sp9863a_so",
     stem: "gsp.sp9863a",
@@ -1578,19 +1480,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/hw/gsp.sp9863a.so"],
 }
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_hw_lights_sp9863a_so",
-    stem: "lights.sp9863a",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/hw/lights.sp9863a.so"],
-}
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_enhance_sp9863a_so",
@@ -1603,9 +1492,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/enhance.sp9863a.so"],
 }
 
-
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_android_hardware_camera_provider_2_4_impl_sprd_so",
     stem: "android.hardware.camera.provider@2.4-impl-sprd",
@@ -1615,23 +1501,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/hw/android.hardware.camera.provider@2.4-impl-sprd.so"],
-}
-
-
-
-
-
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_hw_android_hardware_health_1_0_impl_so",
-    stem: "android.hardware.health@1.0-impl",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/hw/android.hardware.health@1.0-impl.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -1656,23 +1525,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/memtrack.sp9863a.so"],
 }
 
-
-
-
-
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_hw_android_hardware_graphics_composer_2_1_impl_so",
-    stem: "android.hardware.graphics.composer@2.1-impl",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.composer@2.1-impl.so"],
-}
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_vendor_sprd_hardware_enhance_1_0_impl_so",
     stem: "vendor.sprd.hardware.enhance@1.0-impl",
@@ -1683,7 +1535,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_keystore_sprdtrusty_so",
@@ -1696,7 +1547,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/hw/keystore.sprdtrusty.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_hw_vendor_sprd_hardware_thermal_1_0_impl_so",
     stem: "vendor.sprd.hardware.thermal@1.0-impl",
@@ -1707,21 +1557,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib64/hw/vendor.sprd.hardware.thermal@1.0-impl.so"],
 }
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_hw_android_hardware_bluetooth_a2dp_1_0_impl_unisoc_so",
-    stem: "android.hardware.bluetooth.a2dp@1.0-impl-unisoc",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/hw/android.hardware.bluetooth.a2dp@1.0-impl-unisoc.so"],
-}
-
-
-
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib64_npidevice_PQTune_sp9863a_so",
@@ -1830,7 +1665,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libusc.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libawb1_so",
     stem: "libawb1",
@@ -1851,7 +1685,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libengfm.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_vendor_sprd_hardware_aprd_1_0_so",
     stem: "vendor.sprd.hardware.aprd@1.0",
@@ -1870,16 +1703,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libbt-vendor.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libaudionpi_so",
-    stem: "libaudionpi",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libaudionpi.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -2003,17 +1826,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libsprdaudiohal_so",
-    stem: "libsprdaudiohal",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libsprdaudiohal.so"],
-}
-
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libstagefright_sprd_mpeg4enc_so",
     stem: "libstagefright_sprd_mpeg4enc",
     vendor: true,
@@ -2063,7 +1875,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libsprdcnr.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libefuse_so",
     stem: "libefuse",
@@ -2083,7 +1894,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libcamfb.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libdumpdata_so",
@@ -2145,7 +1955,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libstagefright_sprd_mpeg4dec.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libSprdImageFilter_so",
     stem: "libSprdImageFilter",
@@ -2196,7 +2005,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libcamdrv.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libnpi_rtc_so",
     stem: "libnpi_rtc",
@@ -2227,8 +2035,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libFMHalSource.so"],
 }
 
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_lib_factorytest_ft2_so",
     stem: "lib_factorytest_ft2",
@@ -2248,7 +2054,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libsprd-ril.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libcamcommon_so",
@@ -2280,7 +2085,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libsprdfa.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libSprdPdAlgo_so",
     stem: "libSprdPdAlgo",
@@ -2309,16 +2113,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libcreatesurface.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libaudioparamteser_so",
-    stem: "libaudioparamteser",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libaudioparamteser.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -2402,16 +2196,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libsprdaudiohal_deathhandler_so",
-    stem: "libsprdaudiohal_deathhandler",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libsprdaudiohal_deathhandler.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libsmartamp_so",
     stem: "libsmartamp",
     vendor: true,
@@ -2440,7 +2224,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libstagefright_soft_imaadpcmdec.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libwvhidl_so",
@@ -2490,16 +2273,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libpvrANDROID_WSEGL.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libsprdaudiohal_4_0_so",
-    stem: "libsprdaudiohal@4.0",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libsprdaudiohal@4.0.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -2562,7 +2335,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libsupl.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libomx_avcdec_hw_sprd_so",
     stem: "libomx_avcdec_hw_sprd",
@@ -2602,7 +2374,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libsprdhdr.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libomx_m4vh263enc_sw_sprd_so",
@@ -2825,16 +2596,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libwebrtc_audio_preprocessing_so",
-    stem: "libwebrtc_audio_preprocessing",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libwebrtc_audio_preprocessing.so"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libsprdlsc_so",
     stem: "libsprdlsc",
     vendor: true,
@@ -2904,8 +2665,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libeng_tok.so"],
 }
 
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libAudioCustomMmi_so",
     stem: "libAudioCustomMmi",
@@ -2955,7 +2714,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libomx_hevcenc_hw_sprd.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libstagefright_sprd_deintl_so",
@@ -3167,7 +2925,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/liblsc.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_libcamrt_so",
     stem: "libcamrt",
@@ -3188,7 +2945,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/librilsprd.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_vendor_sprd_hardware_radio_flavor_1_0_so",
     stem: "vendor.sprd.hardware.radio.flavor@1.0",
@@ -3198,7 +2954,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/vendor.sprd.hardware.radio.flavor@1.0.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_vendor_sprd_hardware_radio_1_0_so",
@@ -3330,7 +3085,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/libsprdfacebeauty.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_vendor_sprd_hardware_connmgr_1_0_so",
     stem: "vendor.sprd.hardware.connmgr@1.0",
@@ -3350,7 +3104,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/libsprddepth.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_vendor_sprd_hardware_enhance_1_0_so",
@@ -3372,23 +3125,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/librpmbclient.so"],
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_production_libpubefuseapi_so",
     stem: "libpubefuseapi",
@@ -3399,7 +3135,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/production/libpubefuseapi.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_vendor_sprd_hardware_aprd_1_0_impl_so",
@@ -3434,7 +3169,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/dpu.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_gralloc_sp9863a_so",
     stem: "gralloc.sp9863a",
@@ -3457,7 +3191,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/keystore.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_sensors_sp9863a_so",
     stem: "sensors.sp9863a",
@@ -3469,7 +3202,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/sensors.sp9863a.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_gatekeeper_default_so",
     stem: "gatekeeper.default",
@@ -3480,7 +3212,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/gatekeeper.default.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_android_hardware_bluetooth_1_0_impl_unisoc_so",
@@ -3526,8 +3257,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/vendor.sprd.hardware.gnss@2.0-impl.so"],
 }
 
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_gsp_sp9863a_so",
     stem: "gsp.sp9863a",
@@ -3538,19 +3267,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/gsp.sp9863a.so"],
 }
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_hw_lights_sp9863a_so",
-    stem: "lights.sp9863a",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/hw/lights.sp9863a.so"],
-}
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_enhance_sp9863a_so",
@@ -3563,9 +3279,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/enhance.sp9863a.so"],
 }
 
-
-
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_android_hardware_camera_provider_2_4_impl_sprd_so",
     stem: "android.hardware.camera.provider@2.4-impl-sprd",
@@ -3575,24 +3288,6 @@ cc_prebuilt_library_shared {
     strip: { none: true },
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so"],
-}
-
-
-
-
-
-
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_hw_android_hardware_health_1_0_impl_so",
-    stem: "android.hardware.health@1.0-impl",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/hw/android.hardware.health@1.0-impl.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -3617,23 +3312,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/memtrack.sp9863a.so"],
 }
 
-
-
-
-
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_hw_android_hardware_graphics_composer_2_1_impl_so",
-    stem: "android.hardware.graphics.composer@2.1-impl",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.composer@2.1-impl.so"],
-}
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_vendor_sprd_hardware_enhance_1_0_impl_so",
     stem: "vendor.sprd.hardware.enhance@1.0-impl",
@@ -3644,7 +3322,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so"],
 }
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_keystore_sprdtrusty_so",
@@ -3657,7 +3334,6 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/keystore.sprdtrusty.so"],
 }
 
-
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_vendor_sprd_hardware_thermal_1_0_impl_so",
     stem: "vendor.sprd.hardware.thermal@1.0-impl",
@@ -3668,22 +3344,6 @@ cc_prebuilt_library_shared {
     check_elf_files: false,
     srcs: ["proprietary/vendor/lib/hw/vendor.sprd.hardware.thermal@1.0-impl.so"],
 }
-
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_hw_android_hardware_bluetooth_a2dp_1_0_impl_unisoc_so",
-    stem: "android.hardware.bluetooth.a2dp@1.0-impl-unisoc",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/hw/android.hardware.bluetooth.a2dp@1.0-impl-unisoc.so"],
-}
-
-
-
-
 
 cc_prebuilt_library_shared {
     name: "qin_vendor_lib_npidevice_libdloader_so",
@@ -4477,18 +4137,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qin_vendor_bin_hw_android_hardware_bluetooth_a2dp_1_0_service_unisoc",
-    stem: "android.hardware.bluetooth.a2dp@1.0-service.unisoc",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    overrides: ["android.hardware.bluetooth.a2dp@1.0-service.unisoc"],
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/bin/hw/android.hardware.bluetooth.a2dp@1.0-service.unisoc"],
-}
-
-cc_prebuilt_binary {
     name: "qin_vendor_bin_hw_vendor_sprd_hardware_thermal_1_0_service",
     stem: "vendor.sprd.hardware.thermal@1.0-service",
     vendor: true,
@@ -4732,65 +4380,6 @@ cc_prebuilt_binary {
 
 // Qin2Pro WIP: AOSP-built compatibility libs replacing missing/broken vendor deps
 cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libminijail_so",
-    stem: "libminijail",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libminijail.so"],
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-cc_prebuilt_binary {
-    name: "qin_vendor_bin_hw_android_hardware_audio_2_0_service",
-    stem: "android.hardware.audio@2.0-service",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/bin/hw/android.hardware.audio@2.0-service"],
-}
-
-cc_prebuilt_library_shared {
     name: "qin_vendor_lib_hw_audio_primary_sp9863a_so",
     stem: "audio.primary.sp9863a",
     vendor: true,
@@ -4801,131 +4390,29 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib/hw/audio.primary.sp9863a.so"],
 }
 
-
-
-
-
-
 // Stock audio impl blobs (P-era ABI); override the AOSP-built impls which
 // write S-layout audio_config into the P-layout stock primary HAL stack.
 // The 32-bit impl is additionally binary-patched: StreamIn::updateSinkMetadata
 // and StreamOut::updateSourceMetadata are no-oped (bx lr) because the P blob's
 // audio_stream_in/out lack those callback pointers.
-cc_prebuilt_library_shared {
-    name: "qin_audio4_impl_override",
-    stem: "android.hardware.audio@4.0-impl",
-    vendor: true,
-    compile_multilib: "both",
-    multilib: {
-        lib32: { srcs: ["proprietary/vendor/lib/hw/android.hardware.audio@4.0-impl.so"] },
-        lib64: { srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio@4.0-impl.so"] },
-    },
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    overrides: ["android.hardware.audio@4.0-impl"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_audio_effect4_impl_override",
-    stem: "android.hardware.audio.effect@4.0-impl",
-    vendor: true,
-    compile_multilib: "both",
-    multilib: {
-        lib32: { srcs: ["proprietary/vendor/lib/hw/android.hardware.audio.effect@4.0-impl.so"] },
-        lib64: { srcs: ["proprietary/vendor/lib64/hw/android.hardware.audio.effect@4.0-impl.so"] },
-    },
-    relative_install_path: "hw",
-    strip: { none: true },
-    check_elf_files: false,
-    overrides: ["android.hardware.audio.effect@4.0-impl"],
-}
-
 // Match the stock composer wrapper's private adapter ABI.
-cc_prebuilt_library_shared {
-    name: "qin_stock_libhwc2on1adapter",
-    stem: "libhwc2on1adapter",
-    vendor: true,
-    compile_multilib: "both",
-    strip: { none: true },
-    check_elf_files: false,
-    arch: {
-        arm: { srcs: ["proprietary/vendor/lib/libhwc2on1adapter.so"] },
-        arm64: { srcs: ["proprietary/vendor/lib64/libhwc2on1adapter.so"] },
-    },
-}
-
 // Match the stock composer wrapper's private adapter ABI.
-cc_prebuilt_library_shared {
-    name: "qin_stock_libhwc2onfbadapter",
-    stem: "libhwc2onfbadapter",
-    vendor: true,
-    compile_multilib: "both",
-    strip: { none: true },
-    check_elf_files: false,
-    arch: {
-        arm: { srcs: ["proprietary/vendor/lib/libhwc2onfbadapter.so"] },
-        arm64: { srcs: ["proprietary/vendor/lib64/libhwc2onfbadapter.so"] },
-    },
-}
-
 // Stock gralloc wrapper verified against IMG Rogue on the running board.
 // Keep this explicit: removing the conflicting generic blob module must not
 // remove the only installed mapper/allocator implementation from the image.
-cc_prebuilt_library_shared {
-    name: "qin_stock_graphics_mapper_2_0_impl",
-    stem: "android.hardware.graphics.mapper@2.0-impl",
-    vendor: true,
-    relative_install_path: "hw",
-    compile_multilib: "both",
-    strip: { none: true },
-    check_elf_files: false,
-    arch: {
-        arm: { srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl.so"] },
-        arm64: { srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.mapper@2.0-impl.so"] },
-    },
-}
-
 // Stock gralloc wrapper verified against IMG Rogue on the running board.
 // Keep this explicit: removing the conflicting generic blob module must not
 // remove the only installed mapper/allocator implementation from the image.
-cc_prebuilt_library_shared {
-    name: "qin_stock_graphics_allocator_2_0_impl",
-    stem: "android.hardware.graphics.allocator@2.0-impl",
-    vendor: true,
-    relative_install_path: "hw",
-    compile_multilib: "both",
-    strip: { none: true },
-    check_elf_files: false,
-    arch: {
-        arm: { srcs: ["proprietary/vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so"] },
-        arm64: { srcs: ["proprietary/vendor/lib64/hw/android.hardware.graphics.allocator@2.0-impl.so"] },
-    },
-}
-
 // Stock gralloc wrapper verified against IMG Rogue on the running board.
 // Keep this explicit: removing the conflicting generic blob module must not
 // remove the only installed mapper/allocator implementation from the image.
-cc_prebuilt_library_shared {
-    name: "qin_stock_ir_1_0_impl",
-    stem: "android.hardware.ir@1.0-impl",
-    vendor: true,
-    relative_install_path: "hw",
-    compile_multilib: "both",
-    strip: { none: true },
-    check_elf_files: false,
-    arch: {
-        arm: { srcs: ["proprietary/vendor/lib/hw/android.hardware.ir@1.0-impl.so"] },
-        arm64: { srcs: ["proprietary/vendor/lib64/hw/android.hardware.ir@1.0-impl.so"] },
-    },
-}
-
 // Stock gralloc wrapper verified against IMG Rogue on the running board.
 // Keep this explicit: removing the conflicting generic blob module must not
 // remove the only installed mapper/allocator implementation from the image.
 cc_prebuilt_library_shared {
     name: "qin_stock_consumerir_default",
-    stem: "consumerir.default",
+    // consumerir.default is an AOSP module, hw_get_module() tries the platform name first
+    stem: "consumerir.sp9863a",
     vendor: true,
     relative_install_path: "hw",
     compile_multilib: "both",
@@ -4935,770 +4422,6 @@ cc_prebuilt_library_shared {
         arm: { srcs: ["proprietary/vendor/lib/hw/consumerir.default.so"] },
         arm64: { srcs: ["proprietary/vendor/lib64/hw/consumerir.default.so"] },
     },
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libtrusty_so",
-    stem: "libtrusty",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libtrusty.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libtrusty_so",
-    stem: "libtrusty",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libtrusty.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_android_hardware_radio_deprecated_1_0_so",
-    stem: "android.hardware.radio.deprecated@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.radio.deprecated@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_android_hardware_radio_deprecated_1_0_so",
-    stem: "android.hardware.radio.deprecated@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.radio.deprecated@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libsensorndkbridge_so",
-    stem: "libsensorndkbridge",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libsensorndkbridge.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libsensorndkbridge_so",
-    stem: "libsensorndkbridge",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libsensorndkbridge.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libprotobuf_cpp_lite_shim_so",
-    stem: "libprotobuf-cpp-lite",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libprotobuf-cpp-lite.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_libprotobuf_cpp_lite_shim_so",
-    stem: "libprotobuf-cpp-lite",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libprotobuf-cpp-lite.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_audio_common_2_0",
-    stem: "android.hardware.audio.common@2.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.audio.common@2.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_audio_common_2_0",
-    stem: "android.hardware.audio.common@2.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.audio.common@2.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_configstore_1_0",
-    stem: "android.hardware.configstore@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.configstore@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_configstore_1_0",
-    stem: "android.hardware.configstore@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.configstore@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_configstore_1_1",
-    stem: "android.hardware.configstore@1.1",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.configstore@1.1.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_configstore_1_1",
-    stem: "android.hardware.configstore@1.1",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.configstore@1.1.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_graphics_allocator_2_0",
-    stem: "android.hardware.graphics.allocator@2.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.graphics.allocator@2.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_graphics_allocator_2_0",
-    stem: "android.hardware.graphics.allocator@2.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.graphics.allocator@2.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_media_omx_1_0",
-    stem: "android.hardware.media.omx@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.media.omx@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_media_omx_1_0",
-    stem: "android.hardware.media.omx@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.media.omx@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libaudioutils",
-    stem: "libaudioutils",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libaudioutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libaudioutils",
-    stem: "libaudioutils",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libaudioutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libcamera_metadata",
-    stem: "libcamera_metadata",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libcamera_metadata.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libcamera_metadata",
-    stem: "libcamera_metadata",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libcamera_metadata.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libcap",
-    stem: "libcap",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libcap.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libcap",
-    stem: "libcap",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libcap.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libfmq",
-    stem: "libfmq",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libfmq.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libfmq",
-    stem: "libfmq",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libfmq.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libhardware_legacy",
-    stem: "libhardware_legacy",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libhardware_legacy.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libhardware_legacy",
-    stem: "libhardware_legacy",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libhardware_legacy.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libmedia_helper",
-    stem: "libmedia_helper",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libmedia_helper.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libmedia_helper",
-    stem: "libmedia_helper",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libmedia_helper.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libnetutils",
-    stem: "libnetutils",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libnetutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libnetutils",
-    stem: "libnetutils",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libnetutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libnl",
-    stem: "libnl",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libnl.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libnl",
-    stem: "libnl",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libnl.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libpng",
-    stem: "libpng",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libpng.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libpng",
-    stem: "libpng",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libpng.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libpower",
-    stem: "libpower",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libpower.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libpower",
-    stem: "libpower",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libpower.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libsysutils",
-    stem: "libsysutils",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libsysutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libsysutils",
-    stem: "libsysutils",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libsysutils.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libtinyalsa",
-    stem: "libtinyalsa",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libtinyalsa.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libtinyalsa",
-    stem: "libtinyalsa",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libtinyalsa.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libtinyxml2",
-    stem: "libtinyxml2",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libtinyxml2.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libtinyxml2",
-    stem: "libtinyxml2",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libtinyxml2.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libwifi_system_iface",
-    stem: "libwifi-system-iface",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libwifi-system-iface.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libwifi_system_iface",
-    stem: "libwifi-system-iface",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libwifi-system-iface.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libyuv",
-    stem: "libyuv",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libyuv.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libyuv",
-    stem: "libyuv",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libyuv.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libziparchive",
-    stem: "libziparchive",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libziparchive.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libziparchive",
-    stem: "libziparchive",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libziparchive.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_graphics_bufferqueue_1_0",
-    stem: "android.hardware.graphics.bufferqueue@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.graphics.bufferqueue@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_graphics_bufferqueue_1_0",
-    stem: "android.hardware.graphics.bufferqueue@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.graphics.bufferqueue@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_media_1_0",
-    stem: "android.hardware.media@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.media@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_media_1_0",
-    stem: "android.hardware.media@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.media@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_system_suspend_1_0",
-    stem: "android.system.suspend@1.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.system.suspend@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_system_suspend_1_0",
-    stem: "android.system.suspend@1.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.system.suspend@1.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libjpeg",
-    stem: "libjpeg",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libjpeg.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libjpeg",
-    stem: "libjpeg",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libjpeg.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libspeexresampler",
-    stem: "libspeexresampler",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libspeexresampler.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libspeexresampler",
-    stem: "libspeexresampler",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libspeexresampler.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_libui",
-    stem: "libui",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libui.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_libui",
-    stem: "libui",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/libui.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_graphics_allocator_3_0",
-    stem: "android.hardware.graphics.allocator@3.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.graphics.allocator@3.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_graphics_allocator_3_0",
-    stem: "android.hardware.graphics.allocator@3.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.graphics.allocator@3.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib64_android_hardware_graphics_allocator_4_0",
-    stem: "android.hardware.graphics.allocator@4.0",
-    vendor: true,
-    compile_multilib: "64",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/android.hardware.graphics.allocator@4.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vlib_android_hardware_graphics_allocator_4_0",
-    stem: "android.hardware.graphics.allocator@4.0",
-    vendor: true,
-    compile_multilib: "32",
-    relative_install_path: "",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/android.hardware.graphics.allocator@4.0.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_camera_device_1_0_impl_so",
-    stem: "camera.device@1.0-impl",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/camera.device@1.0-impl.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_camera_device_1_0_impl_so",
-    stem: "camera.device@1.0-impl",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/camera.device@1.0-impl.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_camera_device_3_4_external_impl_so",
-    stem: "camera.device@3.4-external-impl",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/camera.device@3.4-external-impl.so"],
-}
-
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib_camera_device_3_4_external_impl_so",
-    stem: "camera.device@3.4-external-impl",
-    vendor: true,
-    compile_multilib: "32",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib/camera.device@3.4-external-impl.so"],
 }
 
 cc_prebuilt_library_shared {
@@ -5743,12 +4466,3 @@ cc_prebuilt_library_shared {
     srcs: ["proprietary/vendor/lib64/libgatekeep28.so"],
 }
 
-cc_prebuilt_library_shared {
-    name: "qin_vendor_lib64_libclang_rt_ubsan_standalone_aarch64_android_so",
-    stem: "libclang_rt.ubsan_standalone-aarch64-android",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/lib64/libclang_rt.ubsan_standalone-aarch64-android.so"],
-}
