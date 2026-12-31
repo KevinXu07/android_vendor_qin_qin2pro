@@ -73,7 +73,11 @@
 /sys/devices/system/cpu/cpu* /cpufreq/scaling_setspeed 0660 system system
 
 /dev/input/event*   0660     system      input
-/dev/iio:device1    0660     system      system
+# The sensor hub and the ADC get their numbers in the order they start
+/dev/iio:device*    0660     system      system
+/sys/devices/platform/sprd-sensorhub/iio:device* buffer/length 0660 system system
+/sys/devices/platform/sprd-sensorhub/iio:device* buffer/enable 0660 system system
+/sys/devices/platform/sprd-sensorhub/iio:device* trigger/current_trigger 0660 system system
 /dev/map_user       0660     system      system
 /sys/devices/platform/soc/soc:aon/41800000.spi/spi_master/spi0/spi0.0/sc27xx-bltc*/leds/sc27xx:red hw_pattern 0660 system system
 /sys/devices/platform/soc/soc:aon/41800000.spi/spi_master/spi0/spi0.0/sc27xx-bltc*/leds/sc27xx:green hw_pattern 0660 system system
