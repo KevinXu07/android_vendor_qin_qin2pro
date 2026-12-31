@@ -22,21 +22,18 @@ class BufferInfoQin : public LegacyBufferInfoGetter {
     if (pi[0] != -1 || pi[1] != -1 ||
         pi[5] <= 0 || pi[5] >= 8192 || pi[6] <= 0 || pi[6] >= 8192 ||
         pi[13] < pi[5] || pi[13] >= 8192 || pi[16] < pi[6] ||
-        handle->data[0] < 0 || (pi[8] != 16 && pi[8] != 32))
+        handle->data[0] < 0)
       return {};
 
     // Match the IMG importer: reject compression/layout bits beyond 0x10f.
-    // SPRD XFBC does not decode IMG FBCDC. Unsupported buffers must go
-    // through GPU client composition into the raw framebuffer target.
-    if (pi[7] & ~0x10f)
-      return {};
-
+    // SPRD XFBC does not decode IMG FBCDC. The camera and the video codecs use
+    // YUV formats.
     const uint32_t hal_format = pi[7] & 0xf;
     uint32_t format = ConvertHalFormatToDrm(hal_format);
-    if (format == DRM_FORMAT_INVALID)
-      return {};
-    if ((pi[8] == 16) != (hal_format == HAL_PIXEL_FORMAT_RGB_565))
-      return {};
+    if ((pi[7] & ~0x10f) || format == DRM_FORMAT_INVALID ||
+        (pi[8] != 16 && pi[8] != 32) ||
+        (pi[8] == 16) != (hal_format == HAL_PIXEL_FORMAT_RGB_565))
+      return ForGpu(pi[5], pi[6]);
 
     BufferInfo bi{};
     bi.width = pi[5];
@@ -48,6 +45,19 @@ class BufferInfoQin : public LegacyBufferInfoGetter {
     // A libdrm handle cast reads IMG bpp+flags as 0x198000000020.
     // There is no DRM modifier field at that location in this ABI.
     bi.modifiers[0] = DRM_FORMAT_MOD_LINEAR;
+    return bi;
+  }
+
+ private:
+  // Without a result the composer drops the whole frame, and the picture
+  // flickers. With a buffer that cannot become a framebuffer it leaves the
+  // layer to the GPU.
+  static BufferInfo ForGpu(uint32_t width, uint32_t height) {
+    BufferInfo bi{};
+    bi.width = width;
+    bi.height = height;
+    bi.format = DRM_FORMAT_INVALID;
+    bi.prime_fds[0] = -1;
     return bi;
   }
 };
