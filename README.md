@@ -10,10 +10,9 @@ The README of the device tree lists what was checked on the phone.
 - `proprietary/vendor/lib/modules/`: GPU, WiFi, Bluetooth and FM modules. They
   only load on the kernel they were built for (branch `lineage-24.0`). Rebuild
   them after every kernel change that alters symbol versions; check with
-  `tools/check_module_crc.py` of the device tree. They are based on Motorola's
-  `kernel-modules-wcn` (`R-11-release-RON`, Bluetooth from
-  `R-11-release-RONS`) and TI's `ti-img-rogue-driver`
-  (`linuxws/thud/k4.19/1.10.5187610`) with changes for this phone.
+  `tools/check_module_crc.py` of the device tree. Sources and
+  build scripts: [Wi-Fi, Bluetooth and FM](https://github.com/KevinXu07/android_kernel_modules_qin2pro_wcn),
+  [GPU](https://github.com/KevinXu07/android_kernel_modules_qin2pro_gpu).
 - `display/`: hwc3 service based on drm_hwcomposer. It is here, because
   `libdisplay_info` is visible to `//vendor` only.
 - `patches/`: the changes made to the stock camera HAL.
