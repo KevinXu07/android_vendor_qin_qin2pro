@@ -8,7 +8,7 @@ an unpatched extraction. The scripts are idempotent.
 patch_camera_fence.py changes the stock camera's two undefined Fence
 constructor/wait imports in both ELF architectures to FencP aliases.
 Pair them with the device platform patch
-patches/frameworks_native/legacy_camera_fence_abi.patch. The P blob inlines
+patches/frameworks_native/stock_vendor_symbols.patch. The P blob inlines
 close(fd) in its destructor; Android 12's unique_fd constructor tags
 ownership, causing fdsan aborts after the first preview frames. The scoped
 bridge retains the old 8-byte object layout. It keeps fdsan and modern
