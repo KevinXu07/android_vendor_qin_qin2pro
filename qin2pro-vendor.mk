@@ -39,7 +39,6 @@ PRODUCT_PACKAGES += \
     qin_vendor_bin_hw_vendor_sprd_hardware_log_1_0_service \
     qin_vendor_bin_hw_vendor_sprd_hardware_power_3_0_service \
     qin_vendor_bin_hw_vendor_sprd_hardware_thermal_1_0_service \
-    qin_vendor_bin_init_expand \
     qin_vendor_bin_iqfeed \
     qin_vendor_bin_iwnpi \
     qin_vendor_bin_mlogservice \
@@ -509,7 +508,6 @@ PRODUCT_COPY_FILES += \
     $(QIN_BLOBS)/vendor/etc/init/hw/init.s9863a1h10.usb.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.s9863a1h10.usb.rc \
     $(QIN_BLOBS)/vendor/etc/init/hw/init.storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.storage.rc \
     $(QIN_BLOBS)/vendor/etc/init/init.vibdrv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vibdrv.rc \
-    $(QIN_BLOBS)/vendor/etc/init/init_expand.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_expand.rc \
     $(QIN_BLOBS)/vendor/etc/init/iqfeed.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/iqfeed.rc \
     $(QIN_BLOBS)/vendor/etc/init/mlogservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/mlogservice.rc \
     $(QIN_BLOBS)/vendor/etc/init/modem_control.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modem_control.rc \

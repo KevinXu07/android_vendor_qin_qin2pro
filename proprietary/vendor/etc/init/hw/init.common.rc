@@ -117,7 +117,7 @@ on post-fs-data
     #mkdir /data/sprdinfo 0771 system system
     #mkdir /data/apr 0777 system system
     #chown system system /data/apr.conf
-    mkdir /data/mlog 0777
+    #mkdir /data/mlog 0777  # vendor files belong in /data/vendor
 #mkdir /data/misc 01771 system misc  # moved to init.qin_vm.rc
     mkdir /mnt/vendor/productinfo/otpdata 0777 system root
 

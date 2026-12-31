@@ -3810,16 +3810,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qin_vendor_bin_init_expand",
-    stem: "init_expand",
-    vendor: true,
-    compile_multilib: "64",
-    strip: { none: true },
-    check_elf_files: false,
-    srcs: ["proprietary/vendor/bin/init_expand"],
-}
-
-cc_prebuilt_binary {
     name: "qin_vendor_bin_otpd",
     stem: "otpd",
     vendor: true,
